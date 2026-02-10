@@ -1,0 +1,89 @@
+---
+format: revealjs
+embed-resources: true
+---
+
+## 
+
+**This is the folder structure**
+
+::: {.columns}
+
+::: {.column width="40%"}
+
+```
+.
+├── extras
+│   ├── child.qmd
+│   └── sub-child
+│       └── water.jpg
+├── images
+│   └── cat.jpg
+├── parent.qmd
+└── room.jpg
+
+```
+
+:::
+
+::: {.column width="60%"}
+
+To access the JPG images from `parent.qmd`,
+
+the paths are
+
+- `room.jpg` 
+- `images/cat.jpg `
+- `extras/sub-child/water.jpg `
+
+:::
+
+:::
+
+## 
+
+**This is the folder structure**
+
+::: {.columns}
+
+::: {.column width="40%"}
+
+```
+.
+├── extras
+│   ├── child.qmd
+│   └── sub-child
+│       └── water.jpg
+├── images
+│   └── cat.jpg
+├── parent.qmd
+└── room.jpg
+
+
+```
+
+:::
+
+::: {.column width="60%"}
+
+To access the JPG images from `child.qmd`,
+
+the paths are
+
+- `../room.jpg` 
+- `../images/cat.jpg`
+- `sub-child/water.jpg`
+
+:::
+
+:::
+
+
+## Include
+
+All next slides are included using
+
+`{{< include extras/child.qmd >}}`
+
+
+{{< include extras/child.qmd >}}

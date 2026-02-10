@@ -1,0 +1,39 @@
+## All paths work?
+
+Using paths from `parent.qmd`
+
+::: {layout-ncol=3}
+
+![images/cat.jpg](images/cat.jpg){alt="A cat. Source: PxHere (https://pxhere.com/en/photo/1399988)"}
+
+![room.jpg](room.jpg){alt="A room. Source: PxHere (https://pxhere.com/en/photo/923246)"}
+
+![extras/sub-child/water.jpg](extras/sub-child/water.jpg){alt="A water fall. Source: PxHere (https://pxhere.com/en/photo/1026266)"}
+
+:::
+
+## All paths work?
+
+Using paths from `child.qmd`
+
+::: {layout-ncol=3}
+
+![../images/cat.jpg](../images/cat.jpg){alt="A cat. Source: PxHere (https://pxhere.com/en/photo/1399988)"}
+
+![../room.jpg](../room.jpg){alt="A room. Source: PxHere (https://pxhere.com/en/photo/923246)"}
+
+![sub-child/water.jpg](sub-child/water.jpg){alt="A water fall. Source: PxHere (https://pxhere.com/en/photo/1026266)"}
+
+:::
+
+## Conclusion
+
+Apparently 
+
+- '`../images/cat.jpg`'
+
+and
+
+- '`images/cat.jpg`'
+
+are treated as equivalent paths?
